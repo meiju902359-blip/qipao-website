@@ -81,6 +81,41 @@ h1,h2,h3,p{margin-top:0}.hero h1{font-size:clamp(2.3rem,4.4vw,4rem);letter-spaci
  .value:nth-child(3),.value:nth-child(4){border-bottom:0}
 }
 
+
+/* Clean, restrained brand story layout */
+.story-section{width:100%;max-width:none;margin:0 auto;padding:76px max(6%,calc((100% - 1120px)/2)) 82px;background:#fbf8f2;color:#59453e}
+.story-section .story-heading{text-align:center;margin:0 auto 42px}
+.story-section .story-heading>span{display:block;margin-bottom:12px;color:#ad8d61;font:11px Georgia,serif;letter-spacing:.34em}
+.story-section .story-heading h2{margin:0 0 10px;color:#62483f;font-family:"Noto Serif TC","Songti TC",serif;font-size:clamp(25px,3vw,34px);font-weight:500;letter-spacing:.16em;line-height:1.5}
+.story-section .story-heading p{margin:0;color:#928177;font-size:14px;letter-spacing:.08em}
+.story-section .story-layout{display:grid;grid-template-columns:1fr 1fr;gap:58px;align-items:center;max-width:1120px;margin:0 auto}
+.story-section .story-photo{margin:0;padding:0;border:0;background:transparent;box-shadow:none;min-width:0}
+.story-section .story-photo img{display:block;width:100%;height:490px;object-fit:cover;object-position:center}
+.story-section .story-copy{padding:8px 0;min-width:0}
+.story-section .story-en{display:block;margin-bottom:14px;color:#b08e60;font:11px Georgia,serif;letter-spacing:.3em}
+.story-section .story-copy h3{margin:0 0 22px;color:#684b42;font-family:"Noto Serif TC","Songti TC",serif;font-size:23px;font-weight:500;letter-spacing:.1em;line-height:1.6}
+.story-section .story-copy p{margin:0 0 15px;color:#766a61;font-size:15px;line-height:2.15;letter-spacing:.035em}
+.story-section .story-signature{margin-top:26px;padding-top:16px;border-top:1px solid #e5d9c9;color:#8c6f54;font-family:"Noto Serif TC","Songti TC",serif;font-size:15px;letter-spacing:.18em}
+.story-section .story-signature i{color:#c4a16d;font-style:normal}
+.story-section .story-pillars{display:grid;grid-template-columns:repeat(3,1fr);max-width:1120px;margin:52px auto 0;padding:23px 0;border-top:1px solid #e4d8c8;border-bottom:1px solid #e4d8c8}
+.story-section .story-pillars>div{display:grid;grid-template-columns:34px 1fr;column-gap:12px;align-items:center;padding:5px 22px;border-right:1px solid #e4d8c8}
+.story-section .story-pillars>div:last-child{border-right:0}
+.story-section .story-pillars b{grid-row:1/3;color:#b5966b;font:13px Georgia,serif;letter-spacing:.08em}
+.story-section .story-pillars strong{color:#684b42;font-family:"Noto Serif TC","Songti TC",serif;font-size:16px;font-weight:500;letter-spacing:.1em}
+.story-section .story-pillars span{color:#928177;font-size:12px;letter-spacing:.025em}
+@media(max-width:760px){
+ .story-section{padding:52px 6% 58px}
+ .story-section .story-heading{margin-bottom:28px}
+ .story-section .story-heading h2{font-size:24px;letter-spacing:.1em}
+ .story-section .story-layout{grid-template-columns:1fr;gap:25px}
+ .story-section .story-photo img{height:auto;max-height:390px;aspect-ratio:4/3}
+ .story-section .story-copy h3{font-size:21px;margin-bottom:15px}
+ .story-section .story-copy p{font-size:14px;line-height:2}
+ .story-section .story-pillars{grid-template-columns:1fr;margin-top:32px;padding:8px 0}
+ .story-section .story-pillars>div{padding:13px 8px;border-right:0;border-bottom:1px solid #e4d8c8}
+ .story-section .story-pillars>div:last-child{border-bottom:0}
+}
+
 </style>
 </head>
 <body>
@@ -96,21 +131,28 @@ h1,h2,h3,p{margin-top:0}.hero h1{font-size:clamp(2.3rem,4.4vw,4rem);letter-spaci
   <div class="hero-copy"><div class="eyebrow">Qipao · Elegance · Craft</div><h1>穿出東方的優雅</h1><p>傳承旗袍之美，融合現代設計。<br>一針一線，為妳縫製專屬風華。</p><a class="btn" href="#collection">探索旗袍之美　→</a></div>
 </section>
 <section class="section story-section" id="story">
-  <div class="heading"><div class="eyebrow">Our Story</div><h2>一針一線，傳承東方之美</h2><p>讓傳統旗袍走進現代生活，穿出每個人的獨特氣質。</p></div>
-  <div class="story-intro">
-    <div class="story-visual"><img src="旗袍雅集：東方優雅風華.png" alt="東方之美精選旗袍提花布料與手工花扣展示" loading="lazy"></div>
-    <div class="story-text">
-      <div class="story-kicker">Qipao Elegance · Our Philosophy</div>
-      <h3>為優雅而生，為妳細心裁製</h3>
-      <p>一件旗袍的韻味，從一匹好布、一枚巧扣開始。東方之美・旗袍雅集以東方美學為靈感，融合傳統工藝與現代設計，細選緞面、織錦與雅致提花，讓每一種色彩與紋理，都展現獨特氣質。</p>
-      <p>從領襟線條、手工盤扣到合身剪裁，我們重視每一處細節。無論是重要場合或日常雅著，都能依照個人身形、喜好與穿著需求，細心打造專屬的旗袍風格。</p>
+  <div class="story-heading">
+    <span>OUR STORY</span>
+    <h2>一針一線，傳承東方之美</h2>
+    <p>讓傳統旗袍之美，優雅融入現代生活。</p>
+  </div>
+  <div class="story-layout">
+    <div class="story-photo">
+      <img src="旗袍雅集：東方優雅風華.png" alt="東方之美旗袍雅集作品" loading="lazy">
+    </div>
+    <div class="story-copy">
+      <span class="story-en">QIPAO ELEGANCE</span>
+      <h3>以匠心，縫製每一份優雅</h3>
+      <p>東方之美・旗袍雅集，以東方服飾文化為靈感，將傳統韻味與現代美感細緻融合。</p>
+      <p>從布料挑選、色彩搭配，到領襟線條、手工盤扣與合身剪裁，我們珍惜每一道工序，也在意每一處細節。</p>
+      <p>我們相信，旗袍不只是衣裳，更是女性展現自信與氣質的方式。希望每一位穿上旗袍的妳，都能找到屬於自己的東方風采。</p>
+      <div class="story-signature">東方之美 <i>・</i> 旗袍雅集</div>
     </div>
   </div>
-  <div class="values">
-    <article class="value"><div class="symbol">❀</div><h3>東方美學</h3><p>典雅韻味，細節傳情</p></article>
-    <article class="value"><div class="symbol">✂</div><h3>細膩剪裁</h3><p>重視比例與合身細節</p></article>
-    <article class="value"><div class="symbol">♧</div><h3>多元風格</h3><p>傳統典雅，現代時尚</p></article>
-    <article class="value"><div class="symbol">♡</div><h3>貼心訂製</h3><p>依照身形與場合設計</p></article>
+  <div class="story-pillars">
+    <div><b>01</b><strong>東方美學</strong><span>承襲經典，演繹當代韻味</span></div>
+    <div><b>02</b><strong>細節工藝</strong><span>講究布料、盤扣與剪裁</span></div>
+    <div><b>03</b><strong>專屬風格</strong><span>呈現每位女性的獨特氣質</span></div>
   </div>
 </section>
 <section class="soft" id="collection">
